@@ -4,7 +4,7 @@
 
 - Site guide (full write-up, video): https://lucian-ceusan.vercel.app/rezolvari-cyber/fortiweb-cve-2026-142383
 - Episode list: https://lucian-ceusan.vercel.app/minutul-educativ
-- LinkedIn post: <!-- LINKEDIN_URL_EP3 --> _to be added after publishing_
+- LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:activity:7543333461445709824/](https://www.linkedin.com/feed/update/urn:li:activity:7543333461445709824/)
 - Post text (EN + RO): [post.md](post.md)
 
 ## The facts (checked against sources)

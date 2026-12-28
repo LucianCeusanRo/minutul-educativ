@@ -10,7 +10,7 @@ I am a beginner learning to program. The videos are made with AI-assisted tools;
 
 | # | Topic | Status | Site | GitHub | LinkedIn |
 |---|-------|--------|------|--------|----------|
-| 3 | FortiWeb CVE-2026-142383: the patch does not remove backdoor accounts | Page and video online | [guide](https://lucian-ceusan.vercel.app/rezolvari-cyber/fortiweb-cve-2026-142383) | [episodes/03-fortiweb](episodes/03-fortiweb) | <!-- LINKEDIN_URL_EP3 --> _post URL goes here after publishing_ |
+| 3 | FortiWeb CVE-2026-142383: the patch does not remove backdoor accounts | Page and video online | [guide](https://lucian-ceusan.vercel.app/rezolvari-cyber/fortiweb-cve-2026-142383) | [episodes/03-fortiweb](episodes/03-fortiweb) | [post](https://www.linkedin.com/feed/update/urn:li:activity:7543333461445709824/) |
 
 Other episodes (1, 2, 4–10) are in preparation and are **not published yet**. Their post texts, re-checked on 28 Dec 2026, are in [episodes/_verification-2026-12-28](episodes/_verification-2026-12-28).
 
